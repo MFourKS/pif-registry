@@ -1,30 +1,30 @@
 {
- "registry_as_of": "2026-11-27",
+ "registry_as_of": "2026-12-02",
  "funds_total": 570,
  "statuses": {
   "ok": {
    "label": "Ряд собран",
-   "count": 264
+   "count": 265
   },
   "partial": {
    "label": "Ряд неполный",
-   "count": 25
+   "count": 24
   },
   "formed_later": {
    "label": "Фонд сформирован позже",
-   "count": 41
+   "count": 40
   },
   "not_formed": {
    "label": "Фонд ещё формируется",
-   "count": 13
+   "count": 12
   },
   "no_history": {
    "label": "УК не публикует историю",
-   "count": 21
+   "count": 22
   },
   "site_unavailable": {
    "label": "Сайт УК недоступен",
-   "count": 6
+   "count": 0
   },
   "blocked": {
    "label": "Сайт УК блокирует автоматический доступ",
@@ -32,7 +32,7 @@
   },
   "not_found": {
    "label": "Данные фонда не найдены на сайте УК",
-   "count": 141
+   "count": 148
   },
   "parse_error": {
    "label": "Ошибка разбора источника",
@@ -42,7 +42,7 @@
  "funds_with_series": 351,
  "retail_funds": 404,
  "retail_funds_with_series": 330,
- "points_total": 56989,
+ "points_total": 57278,
  "errors": [],
  "known_issues": [
   {
@@ -110,18 +110,18 @@
    "reason": "КИД БКС Управление благосостоянием свёрстаны в несколько колонок с потерей пробелов, дата в тексте не читается. Значения этих фондов из таких файлов не берутся."
   }
  ],
- "warnings_total": 4005,
+ "warnings_total": 4241,
  "warnings_by_stage": {
-  "fetch": 2124,
-  "match": 560,
-  "parse": 1321
+  "fetch": 2132,
+  "match": 558,
+  "parse": 1551
  },
  "yield_check": {
   "tolerance_pp": 0.5,
-  "official_values": 1040,
-  "compared": 966,
-  "not_comparable": 74,
-  "within_tolerance": 875,
+  "official_values": 1042,
+  "compared": 952,
+  "not_comparable": 90,
+  "within_tolerance": 861,
   "mismatches": [
    {
     "fund": "0311-74549820",
@@ -199,11 +199,11 @@
     "fund": "7137",
     "name": "БПИФ рыночных финансовых инструментов «Первая – Фонд Ежемесячный доход»",
     "period_months": 12,
-    "report_date": "2026-10-30",
-    "official_pct": "13.68",
-    "computed_pct": "-0.42",
-    "difference_pp": "-14.10",
-    "source_id": "9f5162bd88724cf1",
+    "report_date": "2026-11-30",
+    "official_pct": "13.62",
+    "computed_pct": "-0.57",
+    "difference_pp": "-14.19",
+    "source_id": "44297d778ab1f475",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -223,11 +223,11 @@
     "fund": "5324",
     "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд консервативный с выплатой дохода»",
     "period_months": 12,
-    "report_date": "2026-10-30",
-    "official_pct": "15.33",
-    "computed_pct": "1.65",
-    "difference_pp": "-13.68",
-    "source_id": "9f5162bd88724cf1",
+    "report_date": "2026-11-30",
+    "official_pct": "15.14",
+    "computed_pct": "1.62",
+    "difference_pp": "-13.52",
+    "source_id": "44297d778ab1f475",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -256,18 +256,6 @@
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
-    "fund": "5325",
-    "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд взвешенный с выплатой дохода»",
-    "period_months": 12,
-    "report_date": "2026-10-30",
-    "official_pct": "8.65",
-    "computed_pct": "-4.20",
-    "difference_pp": "-12.85",
-    "source_id": "9f5162bd88724cf1",
-    "source_url": "https://www.first-am.ru/disclosure/fund",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
     "fund": "5203",
     "name": "ОПИФ рыночных финансовых инструментов «Перспективные облигации»",
     "period_months": 12,
@@ -289,6 +277,18 @@
     "difference_pp": "-12.56",
     "source_id": "8558c20681fcda2e",
     "source_url": "https://www.upravlyaem.ru/upload/iblock/fa0/75wif5efs9pk8gvldk9a7lwfr7iddz96/5.-OPIF-Dividendnye-aktsii_30102026.pdf",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
+    "fund": "5325",
+    "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд взвешенный с выплатой дохода»",
+    "period_months": 12,
+    "report_date": "2026-11-30",
+    "official_pct": "3.29",
+    "computed_pct": "-9.22",
+    "difference_pp": "-12.51",
+    "source_id": "44297d778ab1f475",
+    "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -331,11 +331,11 @@
     "fund": "4979",
     "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд смешанный с выплатой дохода»",
     "period_months": 12,
-    "report_date": "2026-10-30",
-    "official_pct": "1.84",
-    "computed_pct": "-8.97",
-    "difference_pp": "-10.81",
-    "source_id": "9f5162bd88724cf1",
+    "report_date": "2026-11-30",
+    "official_pct": "-6.02",
+    "computed_pct": "-16.48",
+    "difference_pp": "-10.46",
+    "source_id": "44297d778ab1f475",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -544,6 +544,18 @@
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
+    "fund": "7137",
+    "name": "БПИФ рыночных финансовых инструментов «Первая – Фонд Ежемесячный доход»",
+    "period_months": 6,
+    "report_date": "2026-11-30",
+    "official_pct": "6.56",
+    "computed_pct": "-0.33",
+    "difference_pp": "-6.89",
+    "source_id": "44297d778ab1f475",
+    "source_url": "https://www.first-am.ru/disclosure/fund",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
     "fund": "3863",
     "name": "ОПИФ рыночных финансовых инструментов «Лидар»",
     "period_months": 6,
@@ -553,18 +565,6 @@
     "difference_pp": "-6.83",
     "source_id": "1e40f9f1ea2db719",
     "source_url": "https://www.trinfico-am.ru/upload/iblock/9a9/e0575pvwo6rvxuwhfsh51xf93wjsuc46/%D0%9B%D0%B8%D0%B4%D0%B0%D1%80%2030.10.2026.pdf",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
-    "fund": "7137",
-    "name": "БПИФ рыночных финансовых инструментов «Первая – Фонд Ежемесячный доход»",
-    "period_months": 6,
-    "report_date": "2026-10-30",
-    "official_pct": "6.50",
-    "computed_pct": "-0.33",
-    "difference_pp": "-6.83",
-    "source_id": "9f5162bd88724cf1",
-    "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -592,26 +592,26 @@
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
-    "fund": "5325",
-    "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд взвешенный с выплатой дохода»",
-    "period_months": 6,
-    "report_date": "2026-10-30",
-    "official_pct": "2.25",
-    "computed_pct": "-4.42",
-    "difference_pp": "-6.67",
-    "source_id": "9f5162bd88724cf1",
+    "fund": "7160",
+    "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд валютных облигаций с выплатой дохода»",
+    "period_months": 12,
+    "report_date": "2026-11-30",
+    "official_pct": "9.95",
+    "computed_pct": "3.27",
+    "difference_pp": "-6.68",
+    "source_id": "44297d778ab1f475",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
-    "fund": "7160",
-    "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд валютных облигаций с выплатой дохода»",
-    "period_months": 12,
-    "report_date": "2026-10-30",
-    "official_pct": "4.18",
-    "computed_pct": "-2.36",
-    "difference_pp": "-6.54",
-    "source_id": "9f5162bd88724cf1",
+    "fund": "5325",
+    "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд взвешенный с выплатой дохода»",
+    "period_months": 6,
+    "report_date": "2026-11-30",
+    "official_pct": "-0.44",
+    "computed_pct": "-7.10",
+    "difference_pp": "-6.66",
+    "source_id": "44297d778ab1f475",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -619,11 +619,11 @@
     "fund": "5324",
     "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд консервативный с выплатой дохода»",
     "period_months": 6,
-    "report_date": "2026-10-30",
-    "official_pct": "6.97",
-    "computed_pct": "0.54",
-    "difference_pp": "-6.43",
-    "source_id": "9f5162bd88724cf1",
+    "report_date": "2026-11-30",
+    "official_pct": "6.90",
+    "computed_pct": "0.55",
+    "difference_pp": "-6.35",
+    "source_id": "44297d778ab1f475",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -667,11 +667,11 @@
     "fund": "4979",
     "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд смешанный с выплатой дохода»",
     "period_months": 6,
-    "report_date": "2026-10-30",
-    "official_pct": "-3.07",
-    "computed_pct": "-9.17",
-    "difference_pp": "-6.10",
-    "source_id": "9f5162bd88724cf1",
+    "report_date": "2026-11-30",
+    "official_pct": "-6.99",
+    "computed_pct": "-13.13",
+    "difference_pp": "-6.14",
+    "source_id": "44297d778ab1f475",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -916,6 +916,18 @@
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
+    "fund": "4979",
+    "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд смешанный с выплатой дохода»",
+    "period_months": 3,
+    "report_date": "2026-11-30",
+    "official_pct": "4.92",
+    "computed_pct": "1.08",
+    "difference_pp": "-3.84",
+    "source_id": "44297d778ab1f475",
+    "source_url": "https://www.first-am.ru/disclosure/fund",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
     "fund": "5555",
     "name": "ОПИФ рыночных финансовых инструментов «Рантье».",
     "period_months": 1,
@@ -940,18 +952,6 @@
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
-    "fund": "4979",
-    "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд смешанный с выплатой дохода»",
-    "period_months": 3,
-    "report_date": "2026-10-30",
-    "official_pct": "7.64",
-    "computed_pct": "3.89",
-    "difference_pp": "-3.75",
-    "source_id": "9f5162bd88724cf1",
-    "source_url": "https://www.first-am.ru/disclosure/fund",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
     "fund": "6267",
     "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Валютные облигации с выплатой дохода»",
     "period_months": 6,
@@ -961,6 +961,30 @@
     "difference_pp": "-3.61",
     "source_id": "d6b3809090a1cc5b",
     "source_url": "https://www.alfacapital.ru/disclosure/file/63315",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
+    "fund": "7137",
+    "name": "БПИФ рыночных финансовых инструментов «Первая – Фонд Ежемесячный доход»",
+    "period_months": 3,
+    "report_date": "2026-11-30",
+    "official_pct": "3.22",
+    "computed_pct": "-0.35",
+    "difference_pp": "-3.57",
+    "source_id": "44297d778ab1f475",
+    "source_url": "https://www.first-am.ru/disclosure/fund",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
+    "fund": "7160",
+    "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд валютных облигаций с выплатой дохода»",
+    "period_months": 6,
+    "report_date": "2026-11-30",
+    "official_pct": "15.19",
+    "computed_pct": "11.65",
+    "difference_pp": "-3.54",
+    "source_id": "44297d778ab1f475",
+    "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -976,38 +1000,14 @@
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
-    "fund": "7160",
-    "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд валютных облигаций с выплатой дохода»",
-    "period_months": 6,
-    "report_date": "2026-10-30",
-    "official_pct": "7.44",
-    "computed_pct": "4.02",
-    "difference_pp": "-3.42",
-    "source_id": "9f5162bd88724cf1",
-    "source_url": "https://www.first-am.ru/disclosure/fund",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
     "fund": "5325",
     "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд взвешенный с выплатой дохода»",
     "period_months": 3,
-    "report_date": "2026-10-30",
-    "official_pct": "5.23",
-    "computed_pct": "1.83",
-    "difference_pp": "-3.40",
-    "source_id": "9f5162bd88724cf1",
-    "source_url": "https://www.first-am.ru/disclosure/fund",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
-    "fund": "7137",
-    "name": "БПИФ рыночных финансовых инструментов «Первая – Фонд Ежемесячный доход»",
-    "period_months": 3,
-    "report_date": "2026-10-30",
-    "official_pct": "3.19",
-    "computed_pct": "-0.19",
-    "difference_pp": "-3.38",
-    "source_id": "9f5162bd88724cf1",
+    "report_date": "2026-11-30",
+    "official_pct": "3.09",
+    "computed_pct": "-0.33",
+    "difference_pp": "-3.42",
+    "source_id": "44297d778ab1f475",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -1060,18 +1060,6 @@
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
-    "fund": "5324",
-    "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд консервативный с выплатой дохода»",
-    "period_months": 3,
-    "report_date": "2026-10-30",
-    "official_pct": "3.48",
-    "computed_pct": "0.33",
-    "difference_pp": "-3.15",
-    "source_id": "9f5162bd88724cf1",
-    "source_url": "https://www.first-am.ru/disclosure/fund",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
     "fund": "5496",
     "name": "ОПИФ рыночных финансовых инструментов «ВИМ - Облигации. Рантье»",
     "period_months": 1,
@@ -1081,6 +1069,18 @@
     "difference_pp": "-3.13",
     "source_id": "aaf6de206034abe6",
     "source_url": "https://www.wealthim.ru/upload/iblock/a34/bj0x1brnlwm8ixbx0p31snrznnxkqtwa/26_09_30_KID_OPIF_OblRante.pdf",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
+    "fund": "5324",
+    "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд консервативный с выплатой дохода»",
+    "period_months": 3,
+    "report_date": "2026-11-30",
+    "official_pct": "3.55",
+    "computed_pct": "0.43",
+    "difference_pp": "-3.12",
+    "source_id": "44297d778ab1f475",
+    "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -1135,11 +1135,11 @@
     "fund": "7160",
     "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд валютных облигаций с выплатой дохода»",
     "period_months": 3,
-    "report_date": "2026-10-30",
-    "official_pct": "2.21",
-    "computed_pct": "0.40",
-    "difference_pp": "-1.81",
-    "source_id": "9f5162bd88724cf1",
+    "report_date": "2026-11-30",
+    "official_pct": "-0.97",
+    "computed_pct": "-2.66",
+    "difference_pp": "-1.69",
+    "source_id": "44297d778ab1f475",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -1153,18 +1153,6 @@
     "difference_pp": "-1.54",
     "source_id": "51c32c8a09e82f70",
     "source_url": "https://www.alfacapital.ru/disclosure/file/63324",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
-    "fund": "7137",
-    "name": "БПИФ рыночных финансовых инструментов «Первая – Фонд Ежемесячный доход»",
-    "period_months": 1,
-    "report_date": "2026-10-30",
-    "official_pct": "1.07",
-    "computed_pct": "-0.24",
-    "difference_pp": "-1.31",
-    "source_id": "9f5162bd88724cf1",
-    "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -1189,6 +1177,18 @@
     "difference_pp": "-1.20",
     "source_id": "d00f5f79d5c73aa5",
     "source_url": "https://www.alfacapital.ru/disclosure/file/63326",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
+    "fund": "7137",
+    "name": "БПИФ рыночных финансовых инструментов «Первая – Фонд Ежемесячный доход»",
+    "period_months": 1,
+    "report_date": "2026-11-30",
+    "official_pct": "1.11",
+    "computed_pct": "-0.08",
+    "difference_pp": "-1.19",
+    "source_id": "44297d778ab1f475",
+    "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -1222,7 +1222,7 @@
   "flows": 171,
   "flows_within_error": 23
  },
- "corrections_total": 320,
+ "corrections_total": 321,
  "kid_conflicts": [
   {
    "fund": "0118-14241730",
@@ -1270,10 +1270,10 @@
  "tie_out_breaks": [],
  "collection_gap": {
   "companies": [
-   "ООО «УК «А-Капитал»"
+   "ООО \"УК \"Энергия-инвест\""
   ],
-  "funds_with_series": 6,
-  "share": 0.0171,
+  "funds_with_series": 1,
+  "share": 0.0028,
   "limit": 0.1
  },
  "publish_allowed": true
