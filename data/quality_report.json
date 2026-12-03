@@ -1,10 +1,10 @@
 {
- "registry_as_of": "2026-12-02",
+ "registry_as_of": "2026-12-03",
  "funds_total": 570,
  "statuses": {
   "ok": {
    "label": "Ряд собран",
-   "count": 265
+   "count": 266
   },
   "partial": {
    "label": "Ряд неполный",
@@ -16,7 +16,7 @@
   },
   "not_formed": {
    "label": "Фонд ещё формируется",
-   "count": 12
+   "count": 14
   },
   "no_history": {
    "label": "УК не публикует историю",
@@ -24,25 +24,25 @@
   },
   "site_unavailable": {
    "label": "Сайт УК недоступен",
-   "count": 0
+   "count": 1
   },
   "blocked": {
    "label": "Сайт УК блокирует автоматический доступ",
-   "count": 59
+   "count": 57
   },
   "not_found": {
    "label": "Данные фонда не найдены на сайте УК",
-   "count": 148
+   "count": 146
   },
   "parse_error": {
    "label": "Ошибка разбора источника",
    "count": 0
   }
  },
- "funds_with_series": 351,
+ "funds_with_series": 352,
  "retail_funds": 404,
- "retail_funds_with_series": 330,
- "points_total": 57278,
+ "retail_funds_with_series": 331,
+ "points_total": 57410,
  "errors": [],
  "known_issues": [
   {
@@ -110,18 +110,18 @@
    "reason": "КИД БКС Управление благосостоянием свёрстаны в несколько колонок с потерей пробелов, дата в тексте не читается. Значения этих фондов из таких файлов не берутся."
   }
  ],
- "warnings_total": 4241,
+ "warnings_total": 2353,
  "warnings_by_stage": {
-  "fetch": 2132,
-  "match": 558,
-  "parse": 1551
+  "fetch": 857,
+  "match": 287,
+  "parse": 1209
  },
  "yield_check": {
   "tolerance_pp": 0.5,
-  "official_values": 1042,
-  "compared": 952,
+  "official_values": 1046,
+  "compared": 956,
   "not_comparable": 90,
-  "within_tolerance": 861,
+  "within_tolerance": 865,
   "mismatches": [
    {
     "fund": "0311-74549820",
@@ -203,7 +203,7 @@
     "official_pct": "13.62",
     "computed_pct": "-0.57",
     "difference_pp": "-14.19",
-    "source_id": "44297d778ab1f475",
+    "source_id": "33ef5b23255fd173",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -227,7 +227,7 @@
     "official_pct": "15.14",
     "computed_pct": "1.62",
     "difference_pp": "-13.52",
-    "source_id": "44297d778ab1f475",
+    "source_id": "33ef5b23255fd173",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -287,7 +287,7 @@
     "official_pct": "3.29",
     "computed_pct": "-9.22",
     "difference_pp": "-12.51",
-    "source_id": "44297d778ab1f475",
+    "source_id": "33ef5b23255fd173",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -335,7 +335,7 @@
     "official_pct": "-6.02",
     "computed_pct": "-16.48",
     "difference_pp": "-10.46",
-    "source_id": "44297d778ab1f475",
+    "source_id": "33ef5b23255fd173",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -551,7 +551,7 @@
     "official_pct": "6.56",
     "computed_pct": "-0.33",
     "difference_pp": "-6.89",
-    "source_id": "44297d778ab1f475",
+    "source_id": "33ef5b23255fd173",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -599,7 +599,7 @@
     "official_pct": "9.95",
     "computed_pct": "3.27",
     "difference_pp": "-6.68",
-    "source_id": "44297d778ab1f475",
+    "source_id": "33ef5b23255fd173",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -611,7 +611,7 @@
     "official_pct": "-0.44",
     "computed_pct": "-7.10",
     "difference_pp": "-6.66",
-    "source_id": "44297d778ab1f475",
+    "source_id": "33ef5b23255fd173",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -623,7 +623,7 @@
     "official_pct": "6.90",
     "computed_pct": "0.55",
     "difference_pp": "-6.35",
-    "source_id": "44297d778ab1f475",
+    "source_id": "33ef5b23255fd173",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -671,7 +671,7 @@
     "official_pct": "-6.99",
     "computed_pct": "-13.13",
     "difference_pp": "-6.14",
-    "source_id": "44297d778ab1f475",
+    "source_id": "33ef5b23255fd173",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -923,7 +923,7 @@
     "official_pct": "4.92",
     "computed_pct": "1.08",
     "difference_pp": "-3.84",
-    "source_id": "44297d778ab1f475",
+    "source_id": "33ef5b23255fd173",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -971,7 +971,7 @@
     "official_pct": "3.22",
     "computed_pct": "-0.35",
     "difference_pp": "-3.57",
-    "source_id": "44297d778ab1f475",
+    "source_id": "33ef5b23255fd173",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -983,7 +983,7 @@
     "official_pct": "15.19",
     "computed_pct": "11.65",
     "difference_pp": "-3.54",
-    "source_id": "44297d778ab1f475",
+    "source_id": "33ef5b23255fd173",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -1007,7 +1007,7 @@
     "official_pct": "3.09",
     "computed_pct": "-0.33",
     "difference_pp": "-3.42",
-    "source_id": "44297d778ab1f475",
+    "source_id": "33ef5b23255fd173",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -1079,7 +1079,7 @@
     "official_pct": "3.55",
     "computed_pct": "0.43",
     "difference_pp": "-3.12",
-    "source_id": "44297d778ab1f475",
+    "source_id": "33ef5b23255fd173",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -1139,7 +1139,7 @@
     "official_pct": "-0.97",
     "computed_pct": "-2.66",
     "difference_pp": "-1.69",
-    "source_id": "44297d778ab1f475",
+    "source_id": "33ef5b23255fd173",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -1187,7 +1187,7 @@
     "official_pct": "1.11",
     "computed_pct": "-0.08",
     "difference_pp": "-1.19",
-    "source_id": "44297d778ab1f475",
+    "source_id": "33ef5b23255fd173",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -1270,10 +1270,14 @@
  "tie_out_breaks": [],
  "collection_gap": {
   "companies": [
-   "ООО \"УК \"Энергия-инвест\""
+   "ООО \"УК \"КРАСНЫЙ МОСТ\"",
+   "ООО \"УК \"РЕКОРД КАПИТАЛ\"",
+   "ООО \"УК ПРОМСВЯЗЬ\"",
+   "ООО \"Управляющая компания \"САН\"",
+   "ООО УК «Парма-Менеджмент»"
   ],
-  "funds_with_series": 1,
-  "share": 0.0028,
+  "funds_with_series": 27,
+  "share": 0.0767,
   "limit": 0.1
  },
  "publish_allowed": true
