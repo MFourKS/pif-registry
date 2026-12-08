@@ -1,18 +1,18 @@
 {
- "registry_as_of": "2026-12-04",
- "funds_total": 570,
+ "registry_as_of": "2026-12-08",
+ "funds_total": 572,
  "statuses": {
   "ok": {
    "label": "Ряд собран",
-   "count": 266
+   "count": 261
   },
   "partial": {
    "label": "Ряд неполный",
-   "count": 24
+   "count": 30
   },
   "formed_later": {
    "label": "Фонд сформирован позже",
-   "count": 40
+   "count": 41
   },
   "not_formed": {
    "label": "Фонд ещё формируется",
@@ -20,29 +20,29 @@
   },
   "no_history": {
    "label": "УК не публикует историю",
-   "count": 22
+   "count": 21
   },
   "site_unavailable": {
    "label": "Сайт УК недоступен",
-   "count": 3
+   "count": 0
   },
   "blocked": {
    "label": "Сайт УК блокирует автоматический доступ",
-   "count": 57
+   "count": 63
   },
   "not_found": {
    "label": "Данные фонда не найдены на сайте УК",
-   "count": 145
+   "count": 143
   },
   "parse_error": {
    "label": "Ошибка разбора источника",
    "count": 0
   }
  },
- "funds_with_series": 352,
- "retail_funds": 404,
- "retail_funds_with_series": 331,
- "points_total": 57696,
+ "funds_with_series": 353,
+ "retail_funds": 405,
+ "retail_funds_with_series": 332,
+ "points_total": 58018,
  "errors": [],
  "known_issues": [
   {
@@ -80,14 +80,6 @@
   {
    "stage": "parse",
    "uk_inn": "7702172846",
-   "url": "https://www.bcswm.ru/ajax/files/68127/61fedd8d82fed8872339cef9d0cfad2e/",
-   "fund": "",
-   "message": "Незнакомый формат источника https://www.bcswm.ru/ajax/files/68127/61fedd8d82fed8872339cef9d0cfad2e/: Незнакомый формат источника https://www.bcswm.ru/ajax/files/68127/61fedd8d82fed8872339cef9d0cfad2e/: в документе нет даты «по состоянию на»",
-   "reason": "КИД БКС Управление благосостоянием свёрстаны в несколько колонок с потерей пробелов, дата в тексте не читается. Значения этих фондов из таких файлов не берутся."
-  },
-  {
-   "stage": "parse",
-   "uk_inn": "7702172846",
    "url": "https://www.bcswm.ru/ajax/files/68219/e3436f3f184eb20dc5e0b388c3eab8fc/",
    "fund": "",
    "message": "Незнакомый формат источника https://www.bcswm.ru/ajax/files/68219/e3436f3f184eb20dc5e0b388c3eab8fc/: Незнакомый формат источника https://www.bcswm.ru/ajax/files/68219/e3436f3f184eb20dc5e0b388c3eab8fc/: в документе нет даты «по состоянию на»",
@@ -110,18 +102,18 @@
    "reason": "КИД БКС Управление благосостоянием свёрстаны в несколько колонок с потерей пробелов, дата в тексте не читается. Значения этих фондов из таких файлов не берутся."
   }
  ],
- "warnings_total": 3998,
+ "warnings_total": 3893,
  "warnings_by_stage": {
-  "fetch": 2109,
-  "match": 568,
-  "parse": 1321
+  "fetch": 1915,
+  "match": 434,
+  "parse": 1544
  },
  "yield_check": {
   "tolerance_pp": 0.5,
-  "official_values": 1046,
-  "compared": 957,
+  "official_values": 1047,
+  "compared": 958,
   "not_comparable": 89,
-  "within_tolerance": 866,
+  "within_tolerance": 867,
   "mismatches": [
    {
     "fund": "0311-74549820",
@@ -139,12 +131,12 @@
     "fund": "5585",
     "name": "ОПИФ рыночных финансовых инструментов «РСХБ – Денежный поток»",
     "period_months": 12,
-    "report_date": "2026-10-30",
-    "official_pct": "8.98",
-    "computed_pct": "-7.20",
-    "difference_pp": "-16.18",
-    "source_id": "8c7c996bbd919eb2",
-    "source_url": "https://www.rshb-am.ru/upload/iblock/53d/nrfyhsz66qqv2wflxloausdrq6ojik2w/KID_-OPIF_RSKHB_Denezhnyy-potok_-30.10.2026.pdf",
+    "report_date": "2026-11-30",
+    "official_pct": "6.68",
+    "computed_pct": "-9.25",
+    "difference_pp": "-15.93",
+    "source_id": "085895661dc19d2c",
+    "source_url": "https://www.rshb-am.ru/upload/iblock/0f0/fghsm8fg3fj934sc26lk6uxjvf2r4tjh/KID_-OPIF_RSKHB_Denezhnyy-potok_-30.11.2026.pdf",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -163,24 +155,24 @@
     "fund": "5473",
     "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Облигации с выплатой дохода»",
     "period_months": 12,
-    "report_date": "2026-10-30",
-    "official_pct": "11.3",
-    "computed_pct": "-4.03",
-    "difference_pp": "-15.33",
-    "source_id": "51c32c8a09e82f70",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63324",
+    "report_date": "2026-11-30",
+    "official_pct": "10.3",
+    "computed_pct": "-4.79",
+    "difference_pp": "-15.09",
+    "source_id": "4e81b1a0d05a872f",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65400",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
     "fund": "5007",
     "name": "ОПИФ рыночных финансовых инструментов «Финансовый поток»",
     "period_months": 12,
-    "report_date": "2026-10-30",
-    "official_pct": "13.23",
-    "computed_pct": "-1.79",
-    "difference_pp": "-15.02",
-    "source_id": "eee8c0383c7a6c33",
-    "source_url": "https://www.upravlyaem.ru/upload/iblock/4dd/x58y9bww8w1m7gthidppconv30libmd1/16.-OPIF-Finansovyy-potok_30102026.pdf",
+    "report_date": "2026-11-30",
+    "official_pct": "9.92",
+    "computed_pct": "-4.68",
+    "difference_pp": "-14.60",
+    "source_id": "e9aee40b4368b6cd",
+    "source_url": "https://www.upravlyaem.ru/upload/iblock/99d/lvgfc7pcpzxstk7ub3waa8xns77m58ps/16.-OPIF-Finansovyy-potok_30112026.pdf",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -203,7 +195,7 @@
     "official_pct": "13.62",
     "computed_pct": "-0.57",
     "difference_pp": "-14.19",
-    "source_id": "66438a4a8b312a24",
+    "source_id": "1249d102edfc7de4",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -227,7 +219,7 @@
     "official_pct": "15.14",
     "computed_pct": "1.62",
     "difference_pp": "-13.52",
-    "source_id": "66438a4a8b312a24",
+    "source_id": "1249d102edfc7de4",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -247,12 +239,12 @@
     "fund": "0096-58227323",
     "name": "ОПИФ рыночных финансовых инструментов «ТКБ Инвестмент Партнерс – Фонд сбалансированный с выплатой дохода»",
     "period_months": 12,
-    "report_date": "2026-10-30",
-    "official_pct": "9.02",
-    "computed_pct": "-3.99",
-    "difference_pp": "-13.01",
-    "source_id": "090d11050dd3a026",
-    "source_url": "https://tkbip.ru/upload/iblock/7b0/f1iievi5iy4jlzxqqz3v1gzzuidcats9/%D0%9A%D0%98%D0%94%20%D0%A2%D0%9A%D0%91%20%D0%98%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%BC%D0%B5%D0%BD%D1%82%20%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D1%81%20%E2%80%93%20%D0%A4%D0%BE%D0%BD%D0%B4%20%D1%81%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%81%20%D0%B2%D1%8B%D0%BF%D0%BB%D0%B0%D1%82%D0%BE%D0%B9%20%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B0%20%D0%B7%D0%B0%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%202026.pdf",
+    "report_date": "2026-11-30",
+    "official_pct": "7.71",
+    "computed_pct": "-4.98",
+    "difference_pp": "-12.69",
+    "source_id": "443cf700e9bbc7f1",
+    "source_url": "https://tkbip.ru/upload/iblock/2bb/thonyhpeiwkt6n5bg29okxdi1h5bex38/%D0%9A%D0%98%D0%94%20%D0%A2%D0%9A%D0%91%20%D0%98%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%BC%D0%B5%D0%BD%D1%82%20%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D1%81%20%E2%80%93%20%D0%A4%D0%BE%D0%BD%D0%B4%20%D1%81%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%81%20%D0%B2%D1%8B%D0%BF%D0%BB%D0%B0%D1%82%D0%BE%D0%B9%20%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B0%20%D0%B7%D0%B0%20%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%202026.pdf",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -268,18 +260,6 @@
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
-    "fund": "5210",
-    "name": "ОПИФ рыночных финансовых инструментов «Дивидендные акции»",
-    "period_months": 12,
-    "report_date": "2026-10-30",
-    "official_pct": "4.00",
-    "computed_pct": "-8.56",
-    "difference_pp": "-12.56",
-    "source_id": "8558c20681fcda2e",
-    "source_url": "https://www.upravlyaem.ru/upload/iblock/fa0/75wif5efs9pk8gvldk9a7lwfr7iddz96/5.-OPIF-Dividendnye-aktsii_30102026.pdf",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
     "fund": "5325",
     "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд взвешенный с выплатой дохода»",
     "period_months": 12,
@@ -287,7 +267,7 @@
     "official_pct": "3.29",
     "computed_pct": "-9.22",
     "difference_pp": "-12.51",
-    "source_id": "66438a4a8b312a24",
+    "source_id": "1249d102edfc7de4",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -304,27 +284,39 @@
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
+    "fund": "5210",
+    "name": "ОПИФ рыночных финансовых инструментов «Дивидендные акции»",
+    "period_months": 12,
+    "report_date": "2026-11-30",
+    "official_pct": "-7.18",
+    "computed_pct": "-19.09",
+    "difference_pp": "-11.91",
+    "source_id": "242b5fd1c1997312",
+    "source_url": "https://www.upravlyaem.ru/upload/iblock/c98/8vtmwebpuvy3jr74cv13lf0h43dzggm0/5.-OPIF-Dividendnye-aktsii_30112026.pdf",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
     "fund": "4929",
     "name": "ОПИФ рыночных финансовых инструментов «Альфа - Капитал Сбалансированный с выплатой дохода»",
     "period_months": 12,
-    "report_date": "2026-10-30",
-    "official_pct": "7.3",
-    "computed_pct": "-4.07",
-    "difference_pp": "-11.37",
-    "source_id": "d00f5f79d5c73aa5",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63326",
+    "report_date": "2026-11-30",
+    "official_pct": "-0.1",
+    "computed_pct": "-11.56",
+    "difference_pp": "-11.46",
+    "source_id": "8fb93144a8733da7",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65413",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
     "fund": "3863",
     "name": "ОПИФ рыночных финансовых инструментов «Лидар»",
     "period_months": 12,
-    "report_date": "2026-10-30",
-    "official_pct": "6.49",
-    "computed_pct": "-4.54",
-    "difference_pp": "-11.03",
-    "source_id": "1e40f9f1ea2db719",
-    "source_url": "https://www.trinfico-am.ru/upload/iblock/9a9/e0575pvwo6rvxuwhfsh51xf93wjsuc46/%D0%9B%D0%B8%D0%B4%D0%B0%D1%80%2030.10.2026.pdf",
+    "report_date": "2026-11-30",
+    "official_pct": "5.06",
+    "computed_pct": "-5.78",
+    "difference_pp": "-10.84",
+    "source_id": "23d160a967ce4c5c",
+    "source_url": "https://www.trinfico-am.ru/upload/iblock/bca/ashxn8nkz75ku1ufwpv2e7etnqutupwg/%D0%9B%D0%98%D0%94%D0%90%D0%A0%2030.11.2026.pdf",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -335,7 +327,7 @@
     "official_pct": "-6.02",
     "computed_pct": "-16.48",
     "difference_pp": "-10.46",
-    "source_id": "66438a4a8b312a24",
+    "source_id": "1249d102edfc7de4",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -391,36 +383,48 @@
     "fund": "5210",
     "name": "ОПИФ рыночных финансовых инструментов «Дивидендные акции»",
     "period_months": 6,
-    "report_date": "2026-10-30",
-    "official_pct": "-2.79",
-    "computed_pct": "-11.38",
-    "difference_pp": "-8.59",
-    "source_id": "8558c20681fcda2e",
-    "source_url": "https://www.upravlyaem.ru/upload/iblock/fa0/75wif5efs9pk8gvldk9a7lwfr7iddz96/5.-OPIF-Dividendnye-aktsii_30102026.pdf",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
-    "fund": "5007",
-    "name": "ОПИФ рыночных финансовых инструментов «Финансовый поток»",
-    "period_months": 6,
-    "report_date": "2026-10-30",
-    "official_pct": "5.23",
-    "computed_pct": "-3.22",
-    "difference_pp": "-8.45",
-    "source_id": "eee8c0383c7a6c33",
-    "source_url": "https://www.upravlyaem.ru/upload/iblock/4dd/x58y9bww8w1m7gthidppconv30libmd1/16.-OPIF-Finansovyy-potok_30102026.pdf",
+    "report_date": "2026-11-30",
+    "official_pct": "-7.60",
+    "computed_pct": "-16.29",
+    "difference_pp": "-8.69",
+    "source_id": "242b5fd1c1997312",
+    "source_url": "https://www.upravlyaem.ru/upload/iblock/c98/8vtmwebpuvy3jr74cv13lf0h43dzggm0/5.-OPIF-Dividendnye-aktsii_30112026.pdf",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
     "fund": "5210",
     "name": "ОПИФ рыночных финансовых инструментов «Дивидендные акции»",
     "period_months": 3,
-    "report_date": "2026-10-30",
-    "official_pct": "7.67",
-    "computed_pct": "-0.74",
-    "difference_pp": "-8.41",
-    "source_id": "8558c20681fcda2e",
-    "source_url": "https://www.upravlyaem.ru/upload/iblock/fa0/75wif5efs9pk8gvldk9a7lwfr7iddz96/5.-OPIF-Dividendnye-aktsii_30102026.pdf",
+    "report_date": "2026-11-30",
+    "official_pct": "3.31",
+    "computed_pct": "-5.28",
+    "difference_pp": "-8.59",
+    "source_id": "242b5fd1c1997312",
+    "source_url": "https://www.upravlyaem.ru/upload/iblock/c98/8vtmwebpuvy3jr74cv13lf0h43dzggm0/5.-OPIF-Dividendnye-aktsii_30112026.pdf",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
+    "fund": "5626",
+    "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Акции с выплатой дохода»",
+    "period_months": 12,
+    "report_date": "2026-11-30",
+    "official_pct": "-2.4",
+    "computed_pct": "-10.86",
+    "difference_pp": "-8.46",
+    "source_id": "ceee4459723e9f9e",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65375",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
+    "fund": "5007",
+    "name": "ОПИФ рыночных финансовых инструментов «Финансовый поток»",
+    "period_months": 6,
+    "report_date": "2026-11-30",
+    "official_pct": "4.61",
+    "computed_pct": "-3.81",
+    "difference_pp": "-8.42",
+    "source_id": "e9aee40b4368b6cd",
+    "source_url": "https://www.upravlyaem.ru/upload/iblock/99d/lvgfc7pcpzxstk7ub3waa8xns77m58ps/16.-OPIF-Finansovyy-potok_30112026.pdf",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -439,36 +443,24 @@
     "fund": "5585",
     "name": "ОПИФ рыночных финансовых инструментов «РСХБ – Денежный поток»",
     "period_months": 6,
-    "report_date": "2026-10-30",
-    "official_pct": "1.86",
-    "computed_pct": "-6.52",
-    "difference_pp": "-8.38",
-    "source_id": "8c7c996bbd919eb2",
-    "source_url": "https://www.rshb-am.ru/upload/iblock/53d/nrfyhsz66qqv2wflxloausdrq6ojik2w/KID_-OPIF_RSKHB_Denezhnyy-potok_-30.10.2026.pdf",
+    "report_date": "2026-11-30",
+    "official_pct": "0.77",
+    "computed_pct": "-7.58",
+    "difference_pp": "-8.35",
+    "source_id": "085895661dc19d2c",
+    "source_url": "https://www.rshb-am.ru/upload/iblock/0f0/fghsm8fg3fj934sc26lk6uxjvf2r4tjh/KID_-OPIF_RSKHB_Denezhnyy-potok_-30.11.2026.pdf",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
     "fund": "6467",
     "name": "БПИФ рыночных финансовых инструментов «Альфа-Капитал Управляемые акции с выплатой дохода»",
     "period_months": 12,
-    "report_date": "2026-10-30",
-    "official_pct": "8.8",
-    "computed_pct": "0.51",
-    "difference_pp": "-8.29",
-    "source_id": "4be845be4af2b45a",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63287",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
-    "fund": "5626",
-    "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Акции с выплатой дохода»",
-    "period_months": 12,
-    "report_date": "2026-10-30",
-    "official_pct": "6.2",
-    "computed_pct": "-1.93",
-    "difference_pp": "-8.13",
-    "source_id": "ef51be91f18266e6",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63313",
+    "report_date": "2026-11-30",
+    "official_pct": "-0.4",
+    "computed_pct": "-8.26",
+    "difference_pp": "-7.86",
+    "source_id": "818f4d6497d111fd",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65272",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -487,24 +479,12 @@
     "fund": "5473",
     "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Облигации с выплатой дохода»",
     "period_months": 6,
-    "report_date": "2026-10-30",
-    "official_pct": "3.4",
-    "computed_pct": "-3.99",
-    "difference_pp": "-7.39",
-    "source_id": "51c32c8a09e82f70",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63324",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
-    "fund": "4929",
-    "name": "ОПИФ рыночных финансовых инструментов «Альфа - Капитал Сбалансированный с выплатой дохода»",
-    "period_months": 6,
-    "report_date": "2026-10-30",
-    "official_pct": "0.8",
-    "computed_pct": "-6.58",
-    "difference_pp": "-7.38",
-    "source_id": "d00f5f79d5c73aa5",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63326",
+    "report_date": "2026-11-30",
+    "official_pct": "3.0",
+    "computed_pct": "-4.55",
+    "difference_pp": "-7.55",
+    "source_id": "4e81b1a0d05a872f",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65400",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -532,15 +512,15 @@
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
-    "fund": "0096-58227323",
-    "name": "ОПИФ рыночных финансовых инструментов «ТКБ Инвестмент Партнерс – Фонд сбалансированный с выплатой дохода»",
+    "fund": "3863",
+    "name": "ОПИФ рыночных финансовых инструментов «Лидар»",
     "period_months": 6,
-    "report_date": "2026-10-30",
-    "official_pct": "1.76",
-    "computed_pct": "-5.13",
+    "report_date": "2026-11-30",
+    "official_pct": "3.11",
+    "computed_pct": "-3.78",
     "difference_pp": "-6.89",
-    "source_id": "090d11050dd3a026",
-    "source_url": "https://tkbip.ru/upload/iblock/7b0/f1iievi5iy4jlzxqqz3v1gzzuidcats9/%D0%9A%D0%98%D0%94%20%D0%A2%D0%9A%D0%91%20%D0%98%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%BC%D0%B5%D0%BD%D1%82%20%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D1%81%20%E2%80%93%20%D0%A4%D0%BE%D0%BD%D0%B4%20%D1%81%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%81%20%D0%B2%D1%8B%D0%BF%D0%BB%D0%B0%D1%82%D0%BE%D0%B9%20%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B0%20%D0%B7%D0%B0%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%202026.pdf",
+    "source_id": "23d160a967ce4c5c",
+    "source_url": "https://www.trinfico-am.ru/upload/iblock/bca/ashxn8nkz75ku1ufwpv2e7etnqutupwg/%D0%9B%D0%98%D0%94%D0%90%D0%A0%2030.11.2026.pdf",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -551,32 +531,32 @@
     "official_pct": "6.56",
     "computed_pct": "-0.33",
     "difference_pp": "-6.89",
-    "source_id": "66438a4a8b312a24",
+    "source_id": "1249d102edfc7de4",
     "source_url": "https://www.first-am.ru/disclosure/fund",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
-    "fund": "3863",
-    "name": "ОПИФ рыночных финансовых инструментов «Лидар»",
-    "period_months": 6,
-    "report_date": "2026-10-30",
-    "official_pct": "1.70",
-    "computed_pct": "-5.13",
-    "difference_pp": "-6.83",
-    "source_id": "1e40f9f1ea2db719",
-    "source_url": "https://www.trinfico-am.ru/upload/iblock/9a9/e0575pvwo6rvxuwhfsh51xf93wjsuc46/%D0%9B%D0%B8%D0%B4%D0%B0%D1%80%2030.10.2026.pdf",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
     "fund": "6267",
     "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Валютные облигации с выплатой дохода»",
     "period_months": 12,
-    "report_date": "2026-10-30",
-    "official_pct": "2.6",
-    "computed_pct": "-4.15",
-    "difference_pp": "-6.75",
-    "source_id": "d6b3809090a1cc5b",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63315",
+    "report_date": "2026-11-30",
+    "official_pct": "8.7",
+    "computed_pct": "1.82",
+    "difference_pp": "-6.88",
+    "source_id": "b2cb804d4b31dd13",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65392",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
+    "fund": "4929",
+    "name": "ОПИФ рыночных финансовых инструментов «Альфа - Капитал Сбалансированный с выплатой дохода»",
+    "period_months": 6,
+    "report_date": "2026-11-30",
+    "official_pct": "-2.4",
+    "computed_pct": "-9.13",
+    "difference_pp": "-6.73",
+    "source_id": "8fb93144a8733da7",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65413",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -599,7 +579,7 @@
     "official_pct": "9.95",
     "computed_pct": "3.27",
     "difference_pp": "-6.68",
-    "source_id": "66438a4a8b312a24",
+    "source_id": "1249d102edfc7de4",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -611,8 +591,20 @@
     "official_pct": "-0.44",
     "computed_pct": "-7.10",
     "difference_pp": "-6.66",
-    "source_id": "66438a4a8b312a24",
+    "source_id": "1249d102edfc7de4",
     "source_url": "https://www.first-am.ru/disclosure/fund",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
+    "fund": "0096-58227323",
+    "name": "ОПИФ рыночных финансовых инструментов «ТКБ Инвестмент Партнерс – Фонд сбалансированный с выплатой дохода»",
+    "period_months": 6,
+    "report_date": "2026-11-30",
+    "official_pct": "1.58",
+    "computed_pct": "-4.77",
+    "difference_pp": "-6.35",
+    "source_id": "443cf700e9bbc7f1",
+    "source_url": "https://tkbip.ru/upload/iblock/2bb/thonyhpeiwkt6n5bg29okxdi1h5bex38/%D0%9A%D0%98%D0%94%20%D0%A2%D0%9A%D0%91%20%D0%98%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%BC%D0%B5%D0%BD%D1%82%20%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D1%81%20%E2%80%93%20%D0%A4%D0%BE%D0%BD%D0%B4%20%D1%81%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%81%20%D0%B2%D1%8B%D0%BF%D0%BB%D0%B0%D1%82%D0%BE%D0%B9%20%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B0%20%D0%B7%D0%B0%20%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%202026.pdf",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -623,20 +615,8 @@
     "official_pct": "6.90",
     "computed_pct": "0.55",
     "difference_pp": "-6.35",
-    "source_id": "66438a4a8b312a24",
+    "source_id": "1249d102edfc7de4",
     "source_url": "https://www.first-am.ru/disclosure/fund",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
-    "fund": "5626",
-    "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Акции с выплатой дохода»",
-    "period_months": 6,
-    "report_date": "2026-10-30",
-    "official_pct": "1.8",
-    "computed_pct": "-4.51",
-    "difference_pp": "-6.31",
-    "source_id": "ef51be91f18266e6",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63313",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -671,7 +651,7 @@
     "official_pct": "-6.99",
     "computed_pct": "-13.13",
     "difference_pp": "-6.14",
-    "source_id": "66438a4a8b312a24",
+    "source_id": "1249d102edfc7de4",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -691,12 +671,24 @@
     "fund": "6467",
     "name": "БПИФ рыночных финансовых инструментов «Альфа-Капитал Управляемые акции с выплатой дохода»",
     "period_months": 6,
-    "report_date": "2026-10-30",
-    "official_pct": "3.7",
-    "computed_pct": "-1.74",
-    "difference_pp": "-5.44",
-    "source_id": "4be845be4af2b45a",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63287",
+    "report_date": "2026-11-30",
+    "official_pct": "0.3",
+    "computed_pct": "-5.22",
+    "difference_pp": "-5.52",
+    "source_id": "818f4d6497d111fd",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65272",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
+    "fund": "5626",
+    "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Акции с выплатой дохода»",
+    "period_months": 6,
+    "report_date": "2026-11-30",
+    "official_pct": "-1.8",
+    "computed_pct": "-7.27",
+    "difference_pp": "-5.47",
+    "source_id": "ceee4459723e9f9e",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65375",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -727,12 +719,12 @@
     "fund": "5585",
     "name": "ОПИФ рыночных финансовых инструментов «РСХБ – Денежный поток»",
     "period_months": 3,
-    "report_date": "2026-10-30",
-    "official_pct": "2.51",
-    "computed_pct": "-2.64",
-    "difference_pp": "-5.15",
-    "source_id": "8c7c996bbd919eb2",
-    "source_url": "https://www.rshb-am.ru/upload/iblock/53d/nrfyhsz66qqv2wflxloausdrq6ojik2w/KID_-OPIF_RSKHB_Denezhnyy-potok_-30.10.2026.pdf",
+    "report_date": "2026-11-30",
+    "official_pct": "2.20",
+    "computed_pct": "-2.97",
+    "difference_pp": "-5.17",
+    "source_id": "085895661dc19d2c",
+    "source_url": "https://www.rshb-am.ru/upload/iblock/0f0/fghsm8fg3fj934sc26lk6uxjvf2r4tjh/KID_-OPIF_RSKHB_Denezhnyy-potok_-30.11.2026.pdf",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -748,6 +740,18 @@
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
+    "fund": "6467",
+    "name": "БПИФ рыночных финансовых инструментов «Альфа-Капитал Управляемые акции с выплатой дохода»",
+    "period_months": 3,
+    "report_date": "2026-11-30",
+    "official_pct": "11.8",
+    "computed_pct": "7.00",
+    "difference_pp": "-4.80",
+    "source_id": "818f4d6497d111fd",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65272",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
     "fund": "6226",
     "name": "ОПИФ рыночных финансовых инструментов «ВИМ - Сбалансированный. Рантье»",
     "period_months": 6,
@@ -757,30 +761,6 @@
     "difference_pp": "-4.71",
     "source_id": "4db4f1d010ce22ca",
     "source_url": "https://www.wealthim.ru/upload/iblock/12d/i24k8zzva3uah9p52srrgspq83dlun6q/26_09_30_KID_OPIF_SbalRante.pdf",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
-    "fund": "6467",
-    "name": "БПИФ рыночных финансовых инструментов «Альфа-Капитал Управляемые акции с выплатой дохода»",
-    "period_months": 3,
-    "report_date": "2026-10-30",
-    "official_pct": "14.1",
-    "computed_pct": "9.43",
-    "difference_pp": "-4.67",
-    "source_id": "4be845be4af2b45a",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63287",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
-    "fund": "5007",
-    "name": "ОПИФ рыночных финансовых инструментов «Финансовый поток»",
-    "period_months": 3,
-    "report_date": "2026-10-30",
-    "official_pct": "5.63",
-    "computed_pct": "1.06",
-    "difference_pp": "-4.57",
-    "source_id": "eee8c0383c7a6c33",
-    "source_url": "https://www.upravlyaem.ru/upload/iblock/4dd/x58y9bww8w1m7gthidppconv30libmd1/16.-OPIF-Finansovyy-potok_30102026.pdf",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -796,6 +776,18 @@
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
+    "fund": "5007",
+    "name": "ОПИФ рыночных финансовых инструментов «Финансовый поток»",
+    "period_months": 3,
+    "report_date": "2026-11-30",
+    "official_pct": "4.41",
+    "computed_pct": "-0.11",
+    "difference_pp": "-4.52",
+    "source_id": "e9aee40b4368b6cd",
+    "source_url": "https://www.upravlyaem.ru/upload/iblock/99d/lvgfc7pcpzxstk7ub3waa8xns77m58ps/16.-OPIF-Finansovyy-potok_30112026.pdf",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
     "fund": "2487",
     "name": "ОПИФ рыночных финансовых инструментов «Атон – Дивидендные акции: Рантье»",
     "period_months": 3,
@@ -805,30 +797,6 @@
     "difference_pp": "-4.42",
     "source_id": "44db9bd3bb6a36bf",
     "source_url": "https://www.am-aton.ru/upload/iblock/fdb/fq1ykuvcbep2gg72c493pr3s9986vsuu.pdf",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
-    "fund": "5626",
-    "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Акции с выплатой дохода»",
-    "period_months": 3,
-    "report_date": "2026-10-30",
-    "official_pct": "12.9",
-    "computed_pct": "8.62",
-    "difference_pp": "-4.28",
-    "source_id": "ef51be91f18266e6",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63313",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
-    "fund": "4929",
-    "name": "ОПИФ рыночных финансовых инструментов «Альфа - Капитал Сбалансированный с выплатой дохода»",
-    "period_months": 3,
-    "report_date": "2026-10-30",
-    "official_pct": "7.7",
-    "computed_pct": "3.46",
-    "difference_pp": "-4.24",
-    "source_id": "d00f5f79d5c73aa5",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63326",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -856,18 +824,6 @@
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
-    "fund": "3863",
-    "name": "ОПИФ рыночных финансовых инструментов «Лидар»",
-    "period_months": 3,
-    "report_date": "2026-10-30",
-    "official_pct": "2.59",
-    "computed_pct": "-1.61",
-    "difference_pp": "-4.20",
-    "source_id": "1e40f9f1ea2db719",
-    "source_url": "https://www.trinfico-am.ru/upload/iblock/9a9/e0575pvwo6rvxuwhfsh51xf93wjsuc46/%D0%9B%D0%B8%D0%B4%D0%B0%D1%80%2030.10.2026.pdf",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
     "fund": "7276",
     "name": "ОПИФ рыночных финансовых инструментов «Облигации роста - Рантье»",
     "period_months": 1,
@@ -877,6 +833,18 @@
     "difference_pp": "-4.15",
     "source_id": "9a57aad672c0edaa",
     "source_url": "https://finstar-capital.ru/upload/iblock/8de/n9hw6xit4r3ng9t4y3x37d3xb1hejyl5.pdf",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
+    "fund": "3863",
+    "name": "ОПИФ рыночных финансовых инструментов «Лидар»",
+    "period_months": 3,
+    "report_date": "2026-11-30",
+    "official_pct": "1.49",
+    "computed_pct": "-2.65",
+    "difference_pp": "-4.14",
+    "source_id": "23d160a967ce4c5c",
+    "source_url": "https://www.trinfico-am.ru/upload/iblock/bca/ashxn8nkz75ku1ufwpv2e7etnqutupwg/%D0%9B%D0%98%D0%94%D0%90%D0%A0%2030.11.2026.pdf",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -907,12 +875,12 @@
     "fund": "5473",
     "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Облигации с выплатой дохода»",
     "period_months": 3,
-    "report_date": "2026-10-30",
-    "official_pct": "1.9",
-    "computed_pct": "-1.97",
-    "difference_pp": "-3.87",
-    "source_id": "51c32c8a09e82f70",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63324",
+    "report_date": "2026-11-30",
+    "official_pct": "1.6",
+    "computed_pct": "-2.29",
+    "difference_pp": "-3.89",
+    "source_id": "4e81b1a0d05a872f",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65400",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -923,8 +891,20 @@
     "official_pct": "4.92",
     "computed_pct": "1.08",
     "difference_pp": "-3.84",
-    "source_id": "66438a4a8b312a24",
+    "source_id": "1249d102edfc7de4",
     "source_url": "https://www.first-am.ru/disclosure/fund",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
+    "fund": "6267",
+    "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Валютные облигации с выплатой дохода»",
+    "period_months": 6,
+    "report_date": "2026-11-30",
+    "official_pct": "13.8",
+    "computed_pct": "9.96",
+    "difference_pp": "-3.84",
+    "source_id": "b2cb804d4b31dd13",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65392",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -952,18 +932,6 @@
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
-    "fund": "6267",
-    "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Валютные облигации с выплатой дохода»",
-    "period_months": 6,
-    "report_date": "2026-10-30",
-    "official_pct": "6.2",
-    "computed_pct": "2.59",
-    "difference_pp": "-3.61",
-    "source_id": "d6b3809090a1cc5b",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63315",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
     "fund": "7137",
     "name": "БПИФ рыночных финансовых инструментов «Первая – Фонд Ежемесячный доход»",
     "period_months": 3,
@@ -971,7 +939,7 @@
     "official_pct": "3.22",
     "computed_pct": "-0.35",
     "difference_pp": "-3.57",
-    "source_id": "66438a4a8b312a24",
+    "source_id": "1249d102edfc7de4",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -983,7 +951,7 @@
     "official_pct": "15.19",
     "computed_pct": "11.65",
     "difference_pp": "-3.54",
-    "source_id": "66438a4a8b312a24",
+    "source_id": "1249d102edfc7de4",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -1007,20 +975,8 @@
     "official_pct": "3.09",
     "computed_pct": "-0.33",
     "difference_pp": "-3.42",
-    "source_id": "66438a4a8b312a24",
+    "source_id": "1249d102edfc7de4",
     "source_url": "https://www.first-am.ru/disclosure/fund",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
-    "fund": "0096-58227323",
-    "name": "ОПИФ рыночных финансовых инструментов «ТКБ Инвестмент Партнерс – Фонд сбалансированный с выплатой дохода»",
-    "period_months": 3,
-    "report_date": "2026-10-30",
-    "official_pct": "2.03",
-    "computed_pct": "-1.32",
-    "difference_pp": "-3.35",
-    "source_id": "090d11050dd3a026",
-    "source_url": "https://tkbip.ru/upload/iblock/7b0/f1iievi5iy4jlzxqqz3v1gzzuidcats9/%D0%9A%D0%98%D0%94%20%D0%A2%D0%9A%D0%91%20%D0%98%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%BC%D0%B5%D0%BD%D1%82%20%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D1%81%20%E2%80%93%20%D0%A4%D0%BE%D0%BD%D0%B4%20%D1%81%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%81%20%D0%B2%D1%8B%D0%BF%D0%BB%D0%B0%D1%82%D0%BE%D0%B9%20%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B0%20%D0%B7%D0%B0%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%202026.pdf",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -1079,7 +1035,7 @@
     "official_pct": "3.55",
     "computed_pct": "0.43",
     "difference_pp": "-3.12",
-    "source_id": "66438a4a8b312a24",
+    "source_id": "1249d102edfc7de4",
     "source_url": "https://www.first-am.ru/disclosure/fund",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
@@ -1108,6 +1064,18 @@
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
+    "fund": "0096-58227323",
+    "name": "ОПИФ рыночных финансовых инструментов «ТКБ Инвестмент Партнерс – Фонд сбалансированный с выплатой дохода»",
+    "period_months": 3,
+    "report_date": "2026-11-30",
+    "official_pct": "2.14",
+    "computed_pct": "-0.75",
+    "difference_pp": "-2.89",
+    "source_id": "443cf700e9bbc7f1",
+    "source_url": "https://tkbip.ru/upload/iblock/2bb/thonyhpeiwkt6n5bg29okxdi1h5bex38/%D0%9A%D0%98%D0%94%20%D0%A2%D0%9A%D0%91%20%D0%98%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%BC%D0%B5%D0%BD%D1%82%20%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D1%81%20%E2%80%93%20%D0%A4%D0%BE%D0%BD%D0%B4%20%D1%81%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%81%20%D0%B2%D1%8B%D0%BF%D0%BB%D0%B0%D1%82%D0%BE%D0%B9%20%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B0%20%D0%B7%D0%B0%20%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%202026.pdf",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
     "fund": "4978",
     "name": "ОПИФ рыночных финансовых инструментов «Первая - Фонд облигаций с выплатой дохода»",
     "period_months": 3,
@@ -1120,15 +1088,39 @@
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
+    "fund": "4929",
+    "name": "ОПИФ рыночных финансовых инструментов «Альфа - Капитал Сбалансированный с выплатой дохода»",
+    "period_months": 3,
+    "report_date": "2026-11-30",
+    "official_pct": "6.3",
+    "computed_pct": "3.91",
+    "difference_pp": "-2.39",
+    "source_id": "8fb93144a8733da7",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65413",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
+    "fund": "5626",
+    "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Акции с выплатой дохода»",
+    "period_months": 3,
+    "report_date": "2026-11-30",
+    "official_pct": "10.4",
+    "computed_pct": "8.40",
+    "difference_pp": "-2.00",
+    "source_id": "ceee4459723e9f9e",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65375",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
     "fund": "6267",
     "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Валютные облигации с выплатой дохода»",
     "period_months": 3,
-    "report_date": "2026-10-30",
-    "official_pct": "1.4",
-    "computed_pct": "-0.58",
-    "difference_pp": "-1.98",
-    "source_id": "d6b3809090a1cc5b",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63315",
+    "report_date": "2026-11-30",
+    "official_pct": "-2.1",
+    "computed_pct": "-3.90",
+    "difference_pp": "-1.80",
+    "source_id": "b2cb804d4b31dd13",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65392",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -1139,44 +1131,8 @@
     "official_pct": "-0.97",
     "computed_pct": "-2.66",
     "difference_pp": "-1.69",
-    "source_id": "66438a4a8b312a24",
+    "source_id": "1249d102edfc7de4",
     "source_url": "https://www.first-am.ru/disclosure/fund",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
-    "fund": "5473",
-    "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Облигации с выплатой дохода»",
-    "period_months": 1,
-    "report_date": "2026-10-30",
-    "official_pct": "1.2",
-    "computed_pct": "-0.34",
-    "difference_pp": "-1.54",
-    "source_id": "51c32c8a09e82f70",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63324",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
-    "fund": "0096-58227323",
-    "name": "ОПИФ рыночных финансовых инструментов «ТКБ Инвестмент Партнерс – Фонд сбалансированный с выплатой дохода»",
-    "period_months": 1,
-    "report_date": "2026-10-30",
-    "official_pct": "1.45",
-    "computed_pct": "0.24",
-    "difference_pp": "-1.21",
-    "source_id": "090d11050dd3a026",
-    "source_url": "https://tkbip.ru/upload/iblock/7b0/f1iievi5iy4jlzxqqz3v1gzzuidcats9/%D0%9A%D0%98%D0%94%20%D0%A2%D0%9A%D0%91%20%D0%98%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%BC%D0%B5%D0%BD%D1%82%20%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D1%81%20%E2%80%93%20%D0%A4%D0%BE%D0%BD%D0%B4%20%D1%81%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%81%20%D0%B2%D1%8B%D0%BF%D0%BB%D0%B0%D1%82%D0%BE%D0%B9%20%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B0%20%D0%B7%D0%B0%20%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%202026.pdf",
-    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
-   },
-   {
-    "fund": "4929",
-    "name": "ОПИФ рыночных финансовых инструментов «Альфа - Капитал Сбалансированный с выплатой дохода»",
-    "period_months": 1,
-    "report_date": "2026-10-30",
-    "official_pct": "7.1",
-    "computed_pct": "5.90",
-    "difference_pp": "-1.20",
-    "source_id": "d00f5f79d5c73aa5",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63326",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
@@ -1187,32 +1143,68 @@
     "official_pct": "1.11",
     "computed_pct": "-0.08",
     "difference_pp": "-1.19",
-    "source_id": "66438a4a8b312a24",
+    "source_id": "1249d102edfc7de4",
     "source_url": "https://www.first-am.ru/disclosure/fund",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
+    "fund": "5473",
+    "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Облигации с выплатой дохода»",
+    "period_months": 1,
+    "report_date": "2026-11-30",
+    "official_pct": "0.3",
+    "computed_pct": "-0.68",
+    "difference_pp": "-0.98",
+    "source_id": "4e81b1a0d05a872f",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65400",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
+    "fund": "4929",
+    "name": "ОПИФ рыночных финансовых инструментов «Альфа - Капитал Сбалансированный с выплатой дохода»",
+    "period_months": 1,
+    "report_date": "2026-11-30",
+    "official_pct": "-3.6",
+    "computed_pct": "-4.51",
+    "difference_pp": "-0.91",
+    "source_id": "8fb93144a8733da7",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65413",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
     "fund": "5626",
     "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Акции с выплатой дохода»",
     "period_months": 1,
-    "report_date": "2026-10-30",
-    "official_pct": "10.7",
-    "computed_pct": "9.64",
-    "difference_pp": "-1.06",
-    "source_id": "ef51be91f18266e6",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63313",
+    "report_date": "2026-11-30",
+    "official_pct": "-4.5",
+    "computed_pct": "-5.29",
+    "difference_pp": "-0.79",
+    "source_id": "ceee4459723e9f9e",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65375",
+    "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
+   },
+   {
+    "fund": "0096-58227323",
+    "name": "ОПИФ рыночных финансовых инструментов «ТКБ Инвестмент Партнерс – Фонд сбалансированный с выплатой дохода»",
+    "period_months": 1,
+    "report_date": "2026-11-30",
+    "official_pct": "0.49",
+    "computed_pct": "-0.29",
+    "difference_pp": "-0.78",
+    "source_id": "443cf700e9bbc7f1",
+    "source_url": "https://tkbip.ru/upload/iblock/2bb/thonyhpeiwkt6n5bg29okxdi1h5bex38/%D0%9A%D0%98%D0%94%20%D0%A2%D0%9A%D0%91%20%D0%98%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%BC%D0%B5%D0%BD%D1%82%20%D0%9F%D0%B0%D1%80%D1%82%D0%BD%D0%B5%D1%80%D1%81%20%E2%80%93%20%D0%A4%D0%BE%D0%BD%D0%B4%20%D1%81%D0%B1%D0%B0%D0%BB%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%81%20%D0%B2%D1%8B%D0%BF%D0%BB%D0%B0%D1%82%D0%BE%D0%B9%20%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B0%20%D0%B7%D0%B0%20%D0%BD%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%202026.pdf",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    },
    {
     "fund": "6267",
     "name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Валютные облигации с выплатой дохода»",
     "period_months": 1,
-    "report_date": "2026-10-30",
-    "official_pct": "-2.3",
-    "computed_pct": "-2.91",
-    "difference_pp": "-0.61",
-    "source_id": "d6b3809090a1cc5b",
-    "source_url": "https://www.alfacapital.ru/disclosure/file/63315",
+    "report_date": "2026-11-30",
+    "official_pct": "3.3",
+    "computed_pct": "2.79",
+    "difference_pp": "-0.51",
+    "source_id": "b2cb804d4b31dd13",
+    "source_url": "https://www.alfacapital.ru/disclosure/file/65392",
     "reason": "Фонд выплачивает доход: официальная доходность учитывает выплаты, а ряд пая их не содержит."
    }
   ]
@@ -1222,7 +1214,7 @@
   "flows": 172,
   "flows_within_error": 24
  },
- "corrections_total": 321,
+ "corrections_total": 337,
  "kid_conflicts": [
   {
    "fund": "0118-14241730",
@@ -1247,7 +1239,7 @@
   },
   {
    "fund": "6267",
-   "compared": 16,
+   "compared": 17,
    "mismatched": 1,
    "worst_day": "2026-10-30",
    "worst_pct": 50.716
@@ -1270,10 +1262,10 @@
  "tie_out_breaks": [],
  "collection_gap": {
   "companies": [
-   "ООО «УК «А-Капитал»"
+   "ООО \"Управляющая компания \"Восток-Запад\""
   ],
-  "funds_with_series": 6,
-  "share": 0.017,
+  "funds_with_series": 2,
+  "share": 0.0057,
   "limit": 0.1
  },
  "publish_allowed": true

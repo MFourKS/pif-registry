@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-08",
  "source_url": "https://www.cbr.ru/vfs/finmarkets/files/supervision/list_pif.xlsx",
- "source_id": "6775e6ffdda453f5",
+ "source_id": "74ec13dda83c3231",
  "funds": [
   {
    "rule_number": "0007-45141428",
@@ -3265,7 +3265,7 @@
    "uk_name": "ООО \"Управляющая компания \"Восток-Запад\"",
    "registered_on": "2019-11-12",
    "formed_on": "2020-01-24",
-   "cbr_status": "Сформирован",
+   "cbr_status": "В стадии прекращения",
    "for_qualified": false,
    "exchange_traded": true,
    "previous_names": [
@@ -9063,8 +9063,8 @@
   },
   {
    "rule_number": "7306",
-   "name": "Биржевой паевой инвестиционный фонд рыночных финансовых инструментов «Финам Облигационный с выплатой»",
-   "short_name": "БПИФ рыночных финансовых инструментов «Финам Облигационный с выплатой»",
+   "name": "Биржевой паевой инвестиционный фонд рыночных финансовых инструментов «Финам Облигационный с капитализацией»",
+   "short_name": "БПИФ рыночных финансовых инструментов «Финам Облигационный с капитализацией»",
    "fund_type": "Биржевой",
    "cbr_category": "Фонд рыночных финансовых инструментов",
    "asset_class": "Облигации",
@@ -9076,7 +9076,9 @@
    "cbr_status": "Сформирован",
    "for_qualified": false,
    "exchange_traded": true,
-   "previous_names": [],
+   "previous_names": [
+    "Биржевой паевой инвестиционный фонд рыночных финансовых инструментов «Финам Облигационный с выплатой» от 22.09.2025"
+   ],
    "isin": "RU000A10CTD8",
    "ticker": "FMBR",
    "currency": "RUB"
@@ -11860,6 +11862,46 @@
    "cbr_status": "Формируется",
    "for_qualified": false,
    "exchange_traded": true,
+   "previous_names": [],
+   "isin": null,
+   "ticker": null,
+   "currency": "RUB"
+  },
+  {
+   "rule_number": "8225",
+   "name": "Открытый паевой инвестиционный фонд рыночных финансовых инструментов «Альфа-Капитал Денежный рынок Премиум»",
+   "short_name": "ОПИФ рыночных финансовых инструментов «Альфа-Капитал Денежный рынок Премиум»",
+   "fund_type": "Открытый",
+   "cbr_category": "Фонд рыночных финансовых инструментов",
+   "asset_class": "Денежный рынок",
+   "uk_inn": "7728142469",
+   "uk_ogrn": "1027739292283",
+   "uk_name": "ООО УК \"Альфа-Капитал\"",
+   "registered_on": "2026-12-07",
+   "formed_on": null,
+   "cbr_status": "Зарегистрирован",
+   "for_qualified": false,
+   "exchange_traded": false,
+   "previous_names": [],
+   "isin": null,
+   "ticker": null,
+   "currency": "RUB"
+  },
+  {
+   "rule_number": "8227-СД",
+   "name": "Интервальный паевой инвестиционный комбинированный фонд «Глобальный резерв возможностей»",
+   "short_name": "ИПИФ комбинированный «Глобальный резерв возможностей»",
+   "fund_type": "Интервальный",
+   "cbr_category": "Комбинированный фонд",
+   "asset_class": "Прочие",
+   "uk_inn": "7701253764",
+   "uk_ogrn": "1027700027233",
+   "uk_name": "ООО \"УК \"Атон-менеджмент\"",
+   "registered_on": "2026-12-07",
+   "formed_on": null,
+   "cbr_status": "Согласован",
+   "for_qualified": true,
+   "exchange_traded": false,
    "previous_names": [],
    "isin": null,
    "ticker": null,
