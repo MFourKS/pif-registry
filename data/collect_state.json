@@ -20,10 +20,6 @@
 "blocked",
 "http://www.raiffeisen-capital.ru/: сайт целиком закрыт для роботов в robots.txt"
 ],
-"7706150949": [
-"site_unavailable",
-"https://solid-mn.ru/services/: ReadTimeout: "
-],
 "7707583543": [
 "site_unavailable",
 "https://www.acapital-am.ru: ReadTimeout: "
@@ -7410,10 +7406,10 @@
 },
 {
 "severity": "warning",
-"stage": "fetch",
+"stage": "match",
 "uk_inn": "7706150949",
-"url": "https://solid-mn.ru/services/",
-"message": "https://solid-mn.ru/services/: ReadTimeout: ",
+"url": "https://solid-mn.ru/services/solid-rentnyy-2/",
+"message": "Не сопоставлено с реестром: ряд из 110 точек (nuxt_payload)",
 "fund": ""
 },
 {
@@ -11589,7 +11585,7 @@
 "stage": "match",
 "uk_inn": "7710183778",
 "url": "https://www.first-am.ru/individuals/etf/etf-moex",
-"message": "Не сопоставлено с реестром: ряд из 2031 точек (first_am_chart)",
+"message": "Не сопоставлено с реестром: ряд из 2033 точек (first_am_chart)",
 "fund": ""
 },
 {
@@ -11605,7 +11601,7 @@
 "stage": "match",
 "uk_inn": "7710183778",
 "url": "https://www.first-am.ru/individuals/etf/etf-sbmm",
-"message": "Не сопоставлено с реестром: ряд из 1286 точек (first_am_chart)",
+"message": "Не сопоставлено с реестром: ряд из 1288 точек (first_am_chart)",
 "fund": ""
 },
 {
@@ -11621,7 +11617,7 @@
 "stage": "match",
 "uk_inn": "7710183778",
 "url": "https://www.first-am.ru/individuals/etf/etf-sipo",
-"message": "Не сопоставлено с реестром: ряд из 603 точек (first_am_chart)",
+"message": "Не сопоставлено с реестром: ряд из 605 точек (first_am_chart)",
 "fund": ""
 },
 {
@@ -11637,7 +11633,7 @@
 "stage": "match",
 "uk_inn": "7710183778",
 "url": "https://www.first-am.ru/individuals/etf/fond-konservativnyi-smart",
-"message": "Не сопоставлено с реестром: ряд из 1370 точек (first_am_chart)",
+"message": "Не сопоставлено с реестром: ряд из 1372 точек (first_am_chart)",
 "fund": ""
 },
 {
@@ -11645,7 +11641,7 @@
 "stage": "match",
 "uk_inn": "7710183778",
 "url": "https://www.first-am.ru/individuals/fund/bond-fund-with-income-payment",
-"message": "Не сопоставлено с реестром: ряд из 1122 точек (first_am_chart)",
+"message": "Не сопоставлено с реестром: ряд из 1124 точек (first_am_chart)",
 "fund": ""
 },
 {
@@ -11653,7 +11649,7 @@
 "stage": "match",
 "uk_inn": "7710183778",
 "url": "https://www.first-am.ru/individuals/fund/fond-levitan",
-"message": "Не сопоставлено с реестром: ряд из 393 точек (first_am_chart)",
+"message": "Не сопоставлено с реестром: ряд из 395 точек (first_am_chart)",
 "fund": ""
 },
 {
@@ -11669,7 +11665,7 @@
 "stage": "match",
 "uk_inn": "7710183778",
 "url": "https://www.first-am.ru/individuals/fund/opif-aktsiy-fond-ros-aktsiy",
-"message": "Не сопоставлено с реестром: ряд из 7322 точек (first_am_chart)",
+"message": "Не сопоставлено с реестром: ряд из 7324 точек (first_am_chart)",
 "fund": ""
 },
 {
@@ -11701,7 +11697,7 @@
 "stage": "match",
 "uk_inn": "7710183778",
 "url": "https://www.first-am.ru/individuals/fund/stock-fund-with-income-payment",
-"message": "Не сопоставлено с реестром: ряд из 1122 точек (first_am_chart)",
+"message": "Не сопоставлено с реестром: ряд из 1124 точек (first_am_chart)",
 "fund": ""
 },
 {
@@ -17988,22 +17984,6 @@
 "severity": "warning",
 "stage": "fetch",
 "uk_inn": "7718919844",
-"url": "https://recordcap.ru/doc/funds/635/download",
-"message": "https://recordcap.ru/doc/funds/635/download: адрес закрыт в robots.txt",
-"fund": ""
-},
-{
-"severity": "warning",
-"stage": "fetch",
-"uk_inn": "7718919844",
-"url": "https://recordcap.ru/doc/funds/635/view",
-"message": "https://recordcap.ru/doc/funds/635/view: адрес закрыт в robots.txt",
-"fund": ""
-},
-{
-"severity": "warning",
-"stage": "fetch",
-"uk_inn": "7718919844",
 "url": "https://recordcap.ru/doc/funds/64/download",
 "message": "https://recordcap.ru/doc/funds/64/download: адрес закрыт в robots.txt",
 "fund": ""
@@ -19780,6 +19760,14 @@
 "severity": "warning",
 "stage": "fetch",
 "uk_inn": "7718919844",
+"url": "https://recordcap.ru/doc/funds/863/view",
+"message": "https://recordcap.ru/doc/funds/863/view: ReadTimeout: ",
+"fund": ""
+},
+{
+"severity": "warning",
+"stage": "fetch",
+"uk_inn": "7718919844",
 "url": "https://recordcap.ru/doc/funds/864/download",
 "message": "https://recordcap.ru/doc/funds/864/download: адрес закрыт в robots.txt",
 "fund": ""
@@ -20994,14 +20982,6 @@
 },
 {
 "severity": "warning",
-"stage": "fetch",
-"uk_inn": "7718919844",
-"url": "https://recordcap.ru/funds/alenka",
-"message": "https://recordcap.ru/funds/alenka: ReadTimeout: ",
-"fund": ""
-},
-{
-"severity": "warning",
 "stage": "match",
 "uk_inn": "7718919844",
 "url": "https://recordcap.ru/doc/funds/1001/view",
@@ -22188,14 +22168,6 @@
 "severity": "warning",
 "stage": "match",
 "uk_inn": "7718919844",
-"url": "https://recordcap.ru/doc/funds/289/download",
-"message": "Не сопоставлено с реестром: КИД: Ключевой информационный документ по состоянию на 29.08.2025г. Загружен: 09.09.2025 Доступен до: 09.09.2028",
-"fund": ""
-},
-{
-"severity": "warning",
-"stage": "match",
-"uk_inn": "7718919844",
 "url": "https://recordcap.ru/doc/funds/289/view",
 "message": "Не сопоставлено с реестром: КИД: Ключевой информационный документ по состоянию на 29.08.2025г.",
 "fund": ""
@@ -22517,14 +22489,6 @@
 "stage": "match",
 "uk_inn": "7718919844",
 "url": "https://recordcap.ru/doc/funds/670/view",
-"message": "Не сопоставлено с реестром: КИД: ЗПИФ недвижимости «Созидатель»",
-"fund": ""
-},
-{
-"severity": "warning",
-"stage": "match",
-"uk_inn": "7718919844",
-"url": "https://recordcap.ru/doc/funds/671/download",
 "message": "Не сопоставлено с реестром: КИД: ЗПИФ недвижимости «Созидатель»",
 "fund": ""
 },
@@ -22997,14 +22961,6 @@
 "stage": "match",
 "uk_inn": "7718919844",
 "url": "https://recordcap.ru/doc/funds/959/view",
-"message": "Не сопоставлено с реестром: КИД: ЗПИФ недвижимости государством или иными лицами. «РЕКОРД-недвижимость»",
-"fund": ""
-},
-{
-"severity": "warning",
-"stage": "match",
-"uk_inn": "7718919844",
-"url": "https://recordcap.ru/doc/funds/960/download",
 "message": "Не сопоставлено с реестром: КИД: ЗПИФ недвижимости государством или иными лицами. «РЕКОРД-недвижимость»",
 "fund": ""
 },
@@ -24766,6 +24722,30 @@
 "uk_inn": "7730149408",
 "url": "https://www.region-am.ru/upload/iblock/da5/qt8qre96iid3ucwx5bswwy2inav1cfvj/0255_0420503_20260630.xlsx",
 "message": "Файл не содержит ряда: Незнакомый формат источника https://www.region-am.ru/upload/iblock/da5/qt8qre96iid3ucwx5bswwy2inav1cfvj/0255_0420503_20260630.xlsx: нет заголовков с датой и стоимостью: ['TOC', 'Сопроводительная информация к отчетност",
+"fund": ""
+},
+{
+"severity": "warning",
+"stage": "parse",
+"uk_inn": "7743304530",
+"url": "https://cdn.t-capital-funds.ru/static/documents/otchet-scha-tmos-30-06-2026.PDF",
+"message": "Справка о СЧА не разобрана: Незнакомый формат источника https://cdn.t-capital-funds.ru/static/documents/otchet-scha-tmos-30-06-2026.PDF: Незнакомый формат источника https://cdn.t-capital-funds.ru/static/documents/otchet-scha-tmos-30-06-2026",
+"fund": ""
+},
+{
+"severity": "warning",
+"stage": "parse",
+"uk_inn": "7743304530",
+"url": "https://cdn.t-capital-funds.ru/static/documents/otchet-scha-tusd-27-02-2026.pdf",
+"message": "Справка о СЧА не разобрана: Незнакомый формат источника https://cdn.t-capital-funds.ru/static/documents/otchet-scha-tusd-27-02-2026.pdf: Незнакомый формат источника https://cdn.t-capital-funds.ru/static/documents/otchet-scha-tusd-27-02-2026",
+"fund": ""
+},
+{
+"severity": "warning",
+"stage": "parse",
+"uk_inn": "7743304530",
+"url": "https://cdn.t-capital-funds.ru/static/documents/otchet-scha-tusd-30-09-2026.PDF",
+"message": "Справка о СЧА не разобрана: Незнакомый формат источника https://cdn.t-capital-funds.ru/static/documents/otchet-scha-tusd-30-09-2026.PDF: Незнакомый формат источника https://cdn.t-capital-funds.ru/static/documents/otchet-scha-tusd-30-09-2026",
 "fund": ""
 },
 {
